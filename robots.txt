@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://janakuparkoti.github.io/indexer/sitemap.xml

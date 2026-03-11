@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fresh Web Resources — Updated Daily</title>
+<meta name="description" content="A curated feed of fresh web resources, tools, guides and articles updated continuously.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<meta http-equiv="refresh" content="300">
+<meta name="google-site-verification" content="Fo7nBeaxabAxcqeGTaxtGy9m6-pnCsfqueLfg2loXuE" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Blog","name":"Fresh Web Resources","description":"Daily updated directory of web resources and guides"}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Georgia,serif;background:#f9f9f7;color:#111;line-height:1.7}
+header{background:#111;color:#fff;padding:32px 48px;border-bottom:3px solid #e63946}
+header h1{font-size:24px;font-weight:800}
+header p{color:#888;font-size:12px;font-family:monospace;margin-top:5px}
+.badge{display:inline-flex;align-items:center;gap:5px;background:#e63946;color:#fff;font-size:10px;font-family:monospace;padding:3px 10px;border-radius:2px;margin-top:9px;font-weight:700;letter-spacing:1px}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+.dot{width:6px;height:6px;background:#fff;border-radius:50%;animation:blink 1s infinite}
+.wrap{max-width:860px;margin:0 auto;padding:36px 24px}
+.meta{font-size:12px;color:#999;font-family:monospace;margin-bottom:24px;padding-bottom:14px;border-bottom:1px solid #e0e0e0}
+.entry{padding:20px 0;border-bottom:1px solid #eee}
+.tag{font-size:10px;font-family:monospace;color:#bbb;margin-bottom:6px;text-transform:uppercase;letter-spacing:1px}
+.title{font-size:19px;font-weight:700;margin-bottom:5px;line-height:1.3}
+.title a{color:#111;text-decoration:none;border-bottom:2px solid #e63946}
+.title a:hover{color:#e63946}
+.url{font-size:11px;color:#e63946;font-family:monospace;word-break:break-all;margin-bottom:4px}
+.desc{font-size:14px;color:#555}
+footer{background:#111;color:#555;text-align:center;padding:20px;font-size:11px;font-family:monospace;margin-top:60px}
+</style>
+</head>
+<body>
+<header>
+  <h1>Fresh Web Resources</h1>
+  <p id="ts">Updated continuously</p>
+  <div class="badge"><span class="dot"></span> LIVE FEED</div>
+</header>
+<div class="wrap">
+  <div class="meta" id="meta"></div>
+  <div id="feed"></div>
+</div>
+<footer id="foot"></footer>
+
+<script>
+// ================================================================
+//  ADD YOUR URLs HERE — copy the format below, paste your link
+//  title and desc are optional — leave as "" to auto-generate
+// ================================================================
+var URLS = [
+
+  {
+    url:   "https://ecombuilderinsider.com/xero-coupon-promo/",
+    title: "Xero Coupon & Promo Codes 2026",
+    desc:  "Latest Xero discount codes and referral deals for new subscribers."
+  },
+  {
+    url:   "https://ecombuilderinsider.com/",
+    title: "eCom Builder Insider — Accounting Software Reviews",
+    desc:  "Reviews and comparisons of Xero, QuickBooks, Wave, FreshBooks and more."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/",
+    title: "Best Accounting Software 2026 — Full Guide",
+    desc:  "Complete guide to the best accounting software for small businesses, freelancers and startups."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/home",
+    title: "Best Accounting Software — Home",
+    desc:  "Home page for the best accounting software resource guide covering all top tools."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/for/small-business",
+    title: "Best Accounting Software for Small Business 2026",
+    desc:  "Top accounting software picks for small business owners — compared by features and price."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/for/startups",
+    title: "Best Accounting Software for Startups 2026",
+    desc:  "Which accounting tools work best for early-stage startups and growing businesses."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/for/freelancers",
+    title: "Best Accounting Software for Freelancers 2026",
+    desc:  "Top accounting software picks for freelancers — features, pricing and honest recommendations."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/comparisons/xero-vs-quickbooks",
+    title: "Xero vs QuickBooks 2026 — Full Comparison",
+    desc:  "Side-by-side comparison of Xero and QuickBooks — pricing, features, pros and cons."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/comparisons/xero-vs-wave",
+    title: "Xero vs Wave 2026 — Which Is Better?",
+    desc:  "Detailed comparison of Xero and Wave accounting software for small businesses."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/comparisons/xero-vs-freshbooks",
+    title: "Xero vs FreshBooks 2026 — Honest Review",
+    desc:  "Comparing Xero and FreshBooks on features, pricing and ease of use for freelancers."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/comparisons/xero-vs-zoho-books",
+    title: "Xero vs Zoho Books 2026 — In-Depth Comparison",
+    desc:  "Full breakdown of Xero vs Zoho Books — which accounting tool is right for your business."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/alternatives/quickbook-alternatives",
+    title: "Best QuickBooks Alternatives 2026",
+    desc:  "Top alternatives to QuickBooks including Xero, Wave, FreshBooks and Zoho Books."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/alternatives/freshbooks-alternative",
+    title: "Best FreshBooks Alternatives 2026",
+    desc:  "Looking for a FreshBooks alternative? Here are the top options compared for small business."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/deals/xero-promo-code-discounts-2026",
+    title: "Xero Promo Code & Discounts 2026",
+    desc:  "Latest Xero promo codes, discount deals and special offers available right now."
+  },
+  {
+    url:   "https://sites.google.com/view/best-akaunting-software/resources/accounting-tips-for-small-business",
+    title: "Accounting Tips for Small Business 2026",
+    desc:  "Practical accounting tips and best practices for small business owners and freelancers."
+  }
+
+  // PASTE NEW ENTRIES ABOVE THIS LINE
+  // Copy this block and change the url/title/desc:
+  //
+  // ,{
+  //   url:   "https://yoursite.com/your-page/",
+  //   title: "Your Page Title",
+  //   desc:  "One sentence about this page."
+  // }
+
+];
+// ================================================================
+//  DO NOT EDIT BELOW THIS LINE
+// ================================================================
+
+var tags = ["Resource","Guide","Review","Tutorial","Article","Tool","Blog Post","Report","Comparison","Resource"];
+function domain(u){try{return new URL(u).hostname.replace("www.","")}catch(e){return u}}
+function slug(u){
+  try{
+    var p=new URL(u).pathname.replace(/\/$/,"").split("/").pop();
+    return p?p.replace(/-/g," ").replace(/\b\w/g,function(c){return c.toUpperCase()}):domain(u);
+  }catch(e){return u}
+}
+var now = new Date();
+document.getElementById("ts").textContent   = "Updated: " + now.toUTCString();
+document.getElementById("foot").textContent = "Fresh Web Resources — " + now.toUTCString();
+document.getElementById("meta").textContent = URLS.length + " entr" + (URLS.length===1?"y":"ies") + " — last updated " + now.toLocaleString();
+
+var feed = document.getElementById("feed");
+if(!URLS.length){
+  feed.innerHTML = "<p style='color:#999;padding:40px 0;font-family:monospace'>No entries yet.</p>";
+} else {
+  feed.innerHTML = URLS.map(function(e,i){
+    var t = e.title || slug(e.url);
+    var d = e.desc  || "A web resource from " + domain(e.url);
+    return "<div class='entry'>"
+      + "<div class='tag'>" + tags[i % tags.length] + " &nbsp;·&nbsp; " + domain(e.url) + "</div>"
+      + "<div class='title'><a href='" + e.url + "' rel='dofollow'>" + t + "</a></div>"
+      + "<div class='url'>" + e.url + "</div>"
+      + "<div class='desc'>" + d + "</div>"
+      + "</div>";
+  }).join("");
+}
+</script>
+</body>
+</html>
